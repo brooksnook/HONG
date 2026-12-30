@@ -1,7 +1,0 @@
-*.exe
-*.dsym
-main
-.vscode
-*.dll
-main.code-workspace
-.gitignore
