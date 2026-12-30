@@ -1,6 +1,5 @@
 #include <raylib.h>
 #include <cmath>
-#include <random>
 #include <src/ball.h>
 #include <src/player_paddle.h>
 #include <src/opponent.h>

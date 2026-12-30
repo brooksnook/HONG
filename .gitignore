@@ -2,3 +2,5 @@
 *.dsym
 main
 .vscode
+*.dll
+maine.code-workspace
