@@ -2,5 +2,4 @@
 *.dsym
 main
 .vscode
-/lib/*.dll
 main.code-workspace
