@@ -3,4 +3,5 @@
 main
 .vscode
 *.dll
-maine.code-workspace
+main.code-workspace
+.gitignore
